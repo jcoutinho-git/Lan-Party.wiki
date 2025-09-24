@@ -1,12 +1,12 @@
--**Registo de Participante. Utilizadores:Participante, Organizador, Administrador Técnico**
+- **Registo de Participante. Utilizadores:Participante, Organizador, Administrador Técnico**
 
 Permite que novos utilizadores criem uma conta no sistema.
 
--**Login do Participante. Utilizadores:Participante, Organizador, Administrador Técnico**
+- **Login do Participante. Utilizadores:Participante, Organizador, Administrador Técnico**
 
 Login seguro para aceder às funcionalidades reservadas.
 
--**Gestão e Definições do Perfil. Utilizadores: Participante, Organizador, Admistrador Técnico**
+- **Gestão e Definições do Perfil. Utilizadores: Participante, Organizador, Admistrador Técnico**
 
 Permite ao utilizador geir e alterar as definições do seu perfil.
 
