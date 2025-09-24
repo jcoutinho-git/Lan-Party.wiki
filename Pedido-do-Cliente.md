@@ -8,5 +8,5 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 
 ## Links Importantes
 
-- [Lista de Utilizadores](./Lista-de-Utilizadores)
-- [Lista de Funcionalidades](./Lista-de-Funcionalidades)
+🔗 [Lista de Utilizadores](./Lista-de-Utilizadores)
+🔗 [Lista de Funcionalidades](./Lista-de-Funcionalidades)
