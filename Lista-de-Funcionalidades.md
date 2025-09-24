@@ -1,4 +1,4 @@
-- Registo de Participante. Utilizadores:Participante, Organizador, Administrador Técnico
+- Registo de Participante. Utilizadores:Participante, Organizador, Administrador Técnico \n
 Permite que novos utilizadores criem uma conta no sistema.
 - Login do Participante. Utilizadores:Participante, Organizador, Administrador Técnico
 Login seguro para aceder às funcionalidades reservadas.
