@@ -10,27 +10,27 @@ Login seguro para aceder às funcionalidades reservadas.
 
 Permite ao utilizador geir e alterar as definições do seu perfil.
 
--**Inscrição nos eventos. Utilizadores: Participante**
+- **Inscrição nos eventos. Utilizadores: Participante**
 
 Permite a inscrição na LAN Party
 
--**Pagamentos Online. Utilizadores:Participante**
+- **Pagamentos Online. Utilizadores:Participante**
 
 Processamento de pagamentos para participantes externos à Universidade.
 
--**Inscrição em torneios. Utilizadores:Participante**
+- **Inscrição em torneios. Utilizadores:Participante**
 
 Permite inscrição em um ou vários torneios disponíveis.
 
--**Gestão do torneio. Utilizadores: Organizador, Administrador Técnico**
+- **Gestão do torneio. Utilizadores: Organizador, Administrador Técnico**
 
 Criar, editar, remover e calendarizar torneios.
 
--**Consulta de Resultados. Utilizadores: Participante, Espectador, Organizador**
+- **Consulta de Resultados. Utilizadores: Participante, Espectador, Organizador**
 
 Visualização dos resultados em direto, durante e após os torneios.
 
--**Notificações. Utilizadores: Participante, Organizador**
+- **Notificações. Utilizadores: Participante, Organizador**
 
 Envio de notificações (email ou app) sobre alterações de torneios, horários ou resultados.
 
