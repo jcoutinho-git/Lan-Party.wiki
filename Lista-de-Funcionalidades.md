@@ -8,7 +8,8 @@ Login seguro para aceder às funcionalidades reservadas.
 
 -**Gestão e Definições do Perfil. Utilizadores: Participante, Organizador, Admistrador Técnico**
 
-Permite ao utilizador geir e alterar as definições do seu perfil
+Permite ao utilizador geir e alterar as definições do seu perfil.
+
 -**Inscrição nos eventos. Utilizadores: Participante**
 
 Permite a inscrição na LAN Party
