@@ -12,6 +12,6 @@
 - O orçamento disponível deve ser o suficiente para organizar o evento de forma adequada.
 
 ### 4. Disponibilidade
-- O sistema deve estar disponível **24/7** durante o período do evento.
+- O sistema deve estar disponível *24/7* durante o período do evento.
 - Períodos de manutenção devem ser previamente agendados fora do evento.
 
