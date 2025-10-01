@@ -6,6 +6,7 @@
 
 ### 2. Segurança
 - Os pagamentos devem ser feitos de forma segura, garantindo a integridade dos participantes.
+- Dados pessoais dos utilizadores devem ser protegidos.
 
 ### 3. Recursos
 - O orçamento disponível deve ser o suficiente para organizar o evento de forma adequada.
