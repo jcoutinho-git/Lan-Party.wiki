@@ -6,4 +6,10 @@
 
 - Permitir autenticação segura como por exemplo autenticação de dois passos
 
+- Permitir a pesquisa e filtragem de dados de forma eficiente
+
+- Validação automática dos campos obrigatórios antes de guardar qualquer registo
+
+- Recuperação de senha através de email
+
 
